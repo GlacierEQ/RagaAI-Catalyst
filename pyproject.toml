@@ -36,7 +36,7 @@ dependencies = [
     "pyopenssl>=24.2.1",
     "psutil~=6.0.0",
     "py-cpuinfo~=9.0.0",
-    "requests~=2.32.3",
+    "requests>=2.32.3,<2.34.0",
     "GPUtil~=1.4.0",
     "ipynbname",
     "tiktoken>=0.7.0",
